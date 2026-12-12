@@ -49,6 +49,8 @@ On the welcome screen, choose **"Setting this up for someone else?"**. You can:
 - Add things to practice, like "Check my Gmail". They appear at the top of their task list.
 - Add yourself as the safe contact, choose whether you'd like notes, and add your own alert words.
 
+**Libraries and senior centers:** tick "This is a shared computer". Each person's progress, activity list and safe contact are then cleared automatically: Sensible Helper restarts fresh when the computer is left unused (staff choose 10 minutes to an hour) or is locked, and every time it starts. You can also set it to start when the computer starts. The staff's choices (tasks shown, email preset, practice tasks, alert words) stay, and pictures of the screen are never kept.
+
 Tutors can use the same screen to set practice tasks between visits, then check "What Sensible Helper did" (Finished tasks, Problems) at the next visit.
 
 ## Check the voice yourself (Mac, for the technically inclined)
