@@ -24,7 +24,7 @@ You may be wondering what a new program on your parent's computer can see, what 
   - **Test message:** a "Send a test message" button, so you can see what a note looks like.
   - **Notes written by a tutor or your parent**, sent when they press Send.
 
-  Notes go from your parent's own Mail and Messages apps on a Mac, like any message they send. On Windows, an email opens ready for them to press Send.
+  Notes go from your parent's own Mail and Messages apps on a Mac, like any message they send. If Mail has no email account on that computer, or on Windows, the email opens as a draft in their web email (Gmail, Outlook or Yahoo, as chosen in setup), and someone presses Send. Texts need Messages signed in with an Apple Account. Setup tells you which of these will work.
 - **Turning it all off:** Settings › Advanced settings › "Online assistance" stops websites and the scam-list check.
 - **Nothing goes to the makers of Sensible Helper.** There is no sign-in, no analytics, no automatic app updates and no crash reports.
 
@@ -48,7 +48,7 @@ The first time Sensible Helper opens, it asks who will use it. Choose **"I'm set
 - Say how they read email (like "Gmail, in the browser"), so the lesson goes straight there.
 - Add things to practice, like "Check my Gmail". They appear at the top of their task list.
 - Add yourself as the safe contact, choose whether you'd like notes, and add your own alert words.
-- Press **"Ask for permissions now"**. The Mac asks its "allow" questions (screen reading, pointing, Mail, Messages) while you're there, instead of later in front of your parent. Nothing is sent.
+- Press **"Ask for permissions now"**. The Mac asks its "allow" questions (pointing, Mail, Messages, then screen reading) while you're there, instead of later in front of your parent. Nothing is sent. Screen reading comes last because the Mac restarts the helper after it; setup carries on where you left off.
 
 **Libraries and senior centers:** tick "This is a shared computer". Each person's progress, activity list and safe contact are then cleared automatically: Sensible Helper restarts fresh when the computer is left unused (staff choose 10 minutes to an hour) or is locked, and every time it starts. You can also set it to start when the computer starts. The staff's choices (tasks shown, email preset, practice tasks, alert words) stay, and pictures of the screen are never kept.
 
