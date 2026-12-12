@@ -42,12 +42,13 @@ You may be wondering what a new program on your parent's computer can see, what 
 
 ## Setting it up for someone
 
-On the welcome screen, choose **"Setting this up for someone else?"**. You can:
+The first time Sensible Helper opens, it asks who will use it. Choose **"I'm setting it up for someone else"** (later, it's **"Setting this up for someone else?"** on the welcome screen). You can:
 - Say what to call them in notes (like "Mom").
 - Choose which tasks they see. For example, only "Read my email".
 - Say how they read email (like "Gmail, in the browser"), so the lesson goes straight there.
 - Add things to practice, like "Check my Gmail". They appear at the top of their task list.
 - Add yourself as the safe contact, choose whether you'd like notes, and add your own alert words.
+- Press **"Ask for permissions now"**. The Mac asks its "allow" questions (screen reading, pointing, Mail, Messages) while you're there, instead of later in front of your parent. Nothing is sent.
 
 **Libraries and senior centers:** tick "This is a shared computer". Each person's progress, activity list and safe contact are then cleared automatically: Sensible Helper restarts fresh when the computer is left unused (staff choose 10 minutes to an hour) or is locked, and every time it starts. You can also set it to start when the computer starts. The staff's choices (tasks shown, email preset, practice tasks, alert words) stay, and pictures of the screen are never kept.
 
