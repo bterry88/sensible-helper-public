@@ -1,0 +1,19 @@
+{
+  "name": "sensible-helper-public",
+  "version": "0.5.23",
+  "description": "The open parts of Sensible Helper: its offline reading-aloud voice and its scam warning list.",
+  "license": "GPL-3.0-or-later",
+  "main": "built-in-voice.js",
+  "scripts": {
+    "fetch-voice": "node scripts/fetch-voice-model.js",
+    "test": "node --test",
+    "say-offline": "node scripts/say-offline.js",
+    "prove-offline": "/usr/bin/sandbox-exec -p '(version 1)(allow default)(deny network*)' node scripts/say-offline.js"
+  },
+  "dependencies": {
+    "kokoro-js": "1.2.1",
+    "@huggingface/transformers": "3.8.1",
+    "phonemizer": "1.2.1",
+    "onnxruntime-node": "1.21.0"
+  }
+}
