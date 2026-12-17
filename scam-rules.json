@@ -1,34 +1,145 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "about": "Warning phrases Sensible Helper looks for when the red button is pressed. Plain words only, never code. Matching ignores capital letters.",
   "learnMore": "https://www.sensibleelectronicsandtechnology.com/education",
   "scamPhrases": [
-    { "phrase": "your computer has been locked", "why": "Fake virus or lock screen" },
-    { "phrase": "do not turn off your computer", "why": "Fake virus or lock screen" },
-    { "phrase": "call microsoft support", "why": "Fake tech support" },
-    { "phrase": "call apple support", "why": "Fake tech support" },
-    { "phrase": "windows defender alert", "why": "Fake tech support" },
-    { "phrase": "your account has been suspended", "why": "Fake account warning" },
-    { "phrase": "unusual activity on your account", "why": "Fake account warning" },
-    { "phrase": "verify your identity", "why": "Asks for personal details" },
-    { "phrase": "refund department", "why": "Fake refund" },
-    { "phrase": "you have been overcharged", "why": "Fake refund" },
-    { "phrase": "remote access", "why": "Asks to control the computer" },
-    { "phrase": "anydesk", "why": "Asks to control the computer" },
-    { "phrase": "teamviewer", "why": "Asks to control the computer" },
-    { "phrase": "warrant for your arrest", "why": "Fake government threat" },
-    { "phrase": "social security number has been suspended", "why": "Fake government threat" },
-    { "phrase": "you have won", "why": "Fake prize" },
-    { "phrase": "claim your prize", "why": "Fake prize" },
-    { "phrase": "package could not be delivered", "why": "Fake delivery notice" },
-    { "phrase": "grandma it's me", "why": "Family emergency scam" },
-    { "phrase": "don't tell mom", "why": "Asks to keep a secret" },
-    { "phrase": "keep this between us", "why": "Asks to keep a secret" }
+    {
+      "phrase": "your computer has been locked",
+      "why": "Fake virus or lock screen"
+    },
+    {
+      "phrase": "do not turn off your computer",
+      "why": "Fake virus or lock screen"
+    },
+    {
+      "phrase": "call microsoft support",
+      "why": "Fake tech support"
+    },
+    {
+      "phrase": "call apple support",
+      "why": "Fake tech support"
+    },
+    {
+      "phrase": "windows defender alert",
+      "why": "Fake tech support"
+    },
+    {
+      "phrase": "your account has been suspended",
+      "why": "Fake account warning"
+    },
+    {
+      "phrase": "unusual activity on your account",
+      "why": "Fake account warning"
+    },
+    {
+      "phrase": "verify your identity",
+      "why": "Asks for personal details"
+    },
+    {
+      "phrase": "refund department",
+      "why": "Fake refund"
+    },
+    {
+      "phrase": "did not authorize this charge",
+      "why": "Fake bill or renewal"
+    },
+    {
+      "phrase": "to cancel and get a refund",
+      "why": "Fake bill or renewal"
+    },
+    {
+      "phrase": "you have been overcharged",
+      "why": "Fake refund"
+    },
+    {
+      "phrase": "remote access",
+      "why": "Asks to control the computer"
+    },
+    {
+      "phrase": "anydesk",
+      "why": "Asks to control the computer"
+    },
+    {
+      "phrase": "teamviewer",
+      "why": "Asks to control the computer"
+    },
+    {
+      "phrase": "warrant for your arrest",
+      "why": "Fake government threat"
+    },
+    {
+      "phrase": "social security number has been suspended",
+      "why": "Fake government threat"
+    },
+    {
+      "phrase": "you have won",
+      "why": "Fake prize"
+    },
+    {
+      "phrase": "claim your prize",
+      "why": "Fake prize"
+    },
+    {
+      "phrase": "package could not be delivered",
+      "why": "Fake delivery notice"
+    },
+    {
+      "phrase": "grandma it's me",
+      "why": "Family emergency scam"
+    },
+    {
+      "phrase": "don't tell mom",
+      "why": "Asks to keep a secret"
+    },
+    {
+      "phrase": "keep this between us",
+      "why": "Asks to keep a secret"
+    }
   ],
   "paymentPhrases": [
-    "gift card", "redeem code", "card number", "credit card", "debit card", "cvv", "security code", "expiration date",
-    "wire transfer", "western union", "moneygram", "bitcoin", "crypto", "zelle", "venmo", "cash app", "paypal",
-    "pay now", "payment", "amount due", "routing number", "account number", "checkout", "billing address"
+    "gift card",
+    "redeem code",
+    "card number",
+    "credit card",
+    "debit card",
+    "cvv",
+    "security code",
+    "expiration date",
+    "wire transfer",
+    "western union",
+    "moneygram",
+    "bitcoin",
+    "crypto",
+    "zelle",
+    "venmo",
+    "cash app",
+    "paypal",
+    "pay now",
+    "payment",
+    "amount due",
+    "routing number",
+    "account number",
+    "checkout",
+    "billing address",
+    "passcode",
+    "online id",
+    "social security number",
+    "password",
+    "verify your identity",
+    "date of birth",
+    "mother's maiden name",
+    "driver’s license",
+    "driver's license",
+    "medicare number",
+    "remote access",
+    "allow access",
+    "connect to your computer",
+    "anydesk",
+    "teamviewer",
+    "logmein",
+    "ultraviewer",
+    "screenconnect",
+    "quick assist"
   ]
 }

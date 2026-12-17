@@ -66,13 +66,14 @@ function createBuiltInVoice({ modelRoot }) {
   return { load, speak, stop };
 }
 
-// Background process: { type: 'speak', id, text } and { type: 'stop' } in; { type: 'piece', id, wav } out.
+// Background process: { type: 'speak', id, text } and { type: 'stop' } in; { type: 'piece', id, wav } and { type: 'done', id } out.
 if (process.parentPort && process.env.SENSIBLE_VOICE_MODELS) {
   const voice = createBuiltInVoice({ modelRoot: process.env.SENSIBLE_VOICE_MODELS });
   process.parentPort.on('message', ({ data }) => {
     if (data?.type === 'stop') voice.stop();
     if (data?.type === 'speak') {
       voice.speak(data.text, { onPiece: (wav) => process.parentPort.postMessage({ type: 'piece', id: data.id, wav }) })
+        .then(() => process.parentPort.postMessage({ type: 'done', id: data.id }))
         .catch((err) => process.parentPort.postMessage({ type: 'failed', id: data.id, message: String(err?.message || err) }));
     }
   });
