@@ -7,8 +7,6 @@
 // Speech is made one sentence at a time, so the first sentence plays while the next is being made.
 // The main process runs this file as its own background process (see the bottom), so a voice problem
 // can never stop the helper, and quitting simply ends it.
-const path = require('path');
-const fs = require('fs');
 
 const MODEL_ID = 'onnx-community/Kokoro-82M-v1.0-ONNX';
 const VOICES = { woman: 'af_heart', man: 'am_michael' };
@@ -31,6 +29,16 @@ function splitForSpeech(text, maxLen = 220) {
   return pieces;
 }
 
+// The voice's AI toolkit also works with pictures, through a large library (sharp) that it loads as it starts. We only
+// make speech, so the app leaves that library out, and this stands in for it. Any use of it fails plainly.
+function leaveOutPictures() {
+  const Module = require('module'), load = Module._load;
+  if (load.leavesOutPictures) return;
+  const noPictures = () => { throw new Error('Pictures aren’t part of the built-in voice.'); };
+  Module._load = function (request, ...rest) { return request === 'sharp' ? noPictures : load.call(this, request, ...rest); };
+  Module._load.leavesOutPictures = true;
+}
+
 function createBuiltInVoice({ modelRoot }) {
   let ttsPromise = null;
   let current = 0; // each speak() gets a number; a newer one (or stop) makes older ones give up
@@ -38,6 +46,7 @@ function createBuiltInVoice({ modelRoot }) {
   function load() {
     if (!ttsPromise) {
       ttsPromise = (async () => {
+        leaveOutPictures();
         const { env } = require('@huggingface/transformers');
         env.allowRemoteModels = false; // never reach the internet
         env.localModelPath = modelRoot;

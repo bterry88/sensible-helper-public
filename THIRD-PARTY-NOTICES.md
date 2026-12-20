@@ -8,7 +8,6 @@ Sensible Helper's built-in reading-aloud voice runs entirely on this computer. I
 | kokoro-js | Apache-2.0 | https://github.com/hexgrad/kokoro |
 | Transformers.js (@huggingface/transformers) | Apache-2.0 | https://github.com/huggingface/transformers.js |
 | ONNX Runtime (onnxruntime-node, onnxruntime-common) | MIT | https://github.com/microsoft/onnxruntime |
-| sharp and libvips (@img) | Apache-2.0 / LGPL-3.0 | https://github.com/lovell/sharp · https://github.com/libvips/libvips |
 | phonemizer.js | Apache-2.0 | https://github.com/xenova/phonemizer.js |
 | eSpeak NG (compiled into phonemizer.js) | GPL-3.0-or-later | https://github.com/espeak-ng/espeak-ng |
 
