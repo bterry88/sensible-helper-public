@@ -96,6 +96,9 @@ The exact versions used in the app are in `package.json`. More detail is in `THI
 - phonemizer.js at the exact version shipped
 - eSpeak NG 1.52.0
 
+## Its limits
+Sensible Helper gives guidance, not guarantees. It can’t recognize every scam, and it isn’t antivirus software. It isn’t made by or connected to Apple, Microsoft, Google, the FTC or any bank. If you think you’ve been scammed, call your bank using the number on the back of your card, and report it at reportfraud.ftc.gov.
+
 ## License
 
 The voice code is GPL-3.0-or-later (see `LICENSE`). The scam warning list may be freely reused.
