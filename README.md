@@ -96,8 +96,11 @@ The exact versions used in the app are in `package.json`. More detail is in `THI
 - phonemizer.js at the exact version shipped
 - eSpeak NG 1.52.0
 
+## Accessibility
+Sensible Helper is built for people who find computers hard to see, hear or handle: one text size setting that enlarges everything, high-contrast colors, a circle color of your choice, reading aloud with a voice that runs on the computer, large buttons, and short steps. Every screen is checked automatically against the WCAG 2.1 AA accessibility rules (buttons and boxes have names a screen reader can say, words have enough contrast, dialogs are labeled) each time the app changes. Testing by hand with VoiceOver (Mac) and NVDA (Windows) is still to come. If something is hard to use, please tell us.
+
 ## Its limits
-Sensible Helper gives guidance, not guarantees. It can’t recognize every scam, and it isn’t antivirus software. It isn’t made by or connected to Apple, Microsoft, Google, the FTC or any bank. If you think you’ve been scammed, call your bank using the number on the back of your card, and report it at reportfraud.ftc.gov.
+Sensible Helper is an educational tool: it teaches, and it keeps to practical limits so it stays out of your way. It gives guidance, not guarantees. It can’t recognize every scam, and it isn’t antivirus software. It isn’t made by or connected to Apple, Microsoft, Google, the FTC or any bank. If you think you’ve been scammed, call your bank using the number on the back of your card, and report it at reportfraud.ftc.gov.
 
 ## License
 
